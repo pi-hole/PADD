@@ -348,12 +348,12 @@ EOF
 
     if [ "${status}" = 200 ]; then
         echo "${data}"
-    elif [ "${status}" = 000 ]; then
-        # connection lost
-        echo "000"
     elif [ "${status}" = 401 ]; then
         # unauthorized
         echo "401"
+    else
+        # connection lost (000) or an error without usable data, e.g., 500 or 502
+        echo "000"
     fi
 }
 
