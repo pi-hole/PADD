@@ -596,7 +596,7 @@ GetNetworkInformation() {
     fi
 
     gateway_v4_iface=$(GetPADDValue iface.v4.name)
-    gateway_v6_iface=$(GetPADDValue iface.v4.name)
+    gateway_v6_iface=$(GetPADDValue iface.v6.name)
 
     # Get IPv4 address of the default interface
     pi_ip4_addrs="$(GetPADDValue iface.v4.num_addrs)"
