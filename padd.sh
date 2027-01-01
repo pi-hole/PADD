@@ -367,6 +367,7 @@ GetPADDData() {
     if [ "${response}" = 000 ]; then
         # connection lost
         padd_data="000"
+        connection_down_flag=true
     elif [ "${response}" = 401 ]; then
         # unauthorized
         padd_data="401"
